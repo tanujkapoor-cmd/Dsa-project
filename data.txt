@@ -1,0 +1,16 @@
+app store	1
+apple	10
+application	8
+apply	6
+aptitude	5
+banana bread	7
+band data	4
+binary tree	9
+cache design	5
+cat videos	4
+data structure	11
+graph theory	1
+machine learning	1
+search engine	8
+search history	6
+trie autocomplete	10

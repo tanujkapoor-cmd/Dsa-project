@@ -1,0 +1,134 @@
+:root {
+    --bg-top: #eef6ff;
+    --bg-bottom: #fff6df;
+    --card: rgba(255, 255, 255, 0.9);
+    --line: rgba(12, 37, 63, 0.12);
+    --text: #10233d;
+    --muted: #607289;
+    --accent: #0b6bcb;
+    --accent-soft: rgba(11, 107, 203, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text);
+    background: radial-gradient(circle at top, var(--bg-top), var(--bg-bottom));
+}
+
+.hero {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.search-card {
+    width: min(760px, 100%);
+    padding: 40px 32px;
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    background: var(--card);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 24px 60px rgba(20, 40, 70, 0.12);
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 12px;
+    color: var(--accent);
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    line-height: 1.05;
+}
+
+.search-shell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+
+#searchInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    padding: 12px 16px;
+    background: transparent;
+}
+
+#voiceButton {
+    border: none;
+    border-radius: 999px;
+    padding: 12px 18px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.status {
+    margin-top: 16px;
+    color: var(--muted);
+}
+
+.suggestions {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.suggestion-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 16px 18px;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+}
+
+.suggestion-item:hover {
+    border-color: rgba(11, 107, 203, 0.4);
+    transform: translateY(-1px);
+}
+
+.suggestion-text {
+    font-weight: 600;
+}
+
+.suggestion-meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+@media (max-width: 640px) {
+    .search-card {
+        padding: 28px 18px;
+    }
+
+    .suggestion-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,13 @@
+[31mfailed to load config from C:\SEM 6\dsa mini project\frontend\vite.config.js[39m
+[31merror when starting dev server:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:421:11)
+    at Object.spawn (node:child_process:796:9)
+    at ensureServiceIsRunning (C:\SEM 6\dsa mini project\frontend\node_modules\esbuild\lib\main.js:2268:29)
+    at build (C:\SEM 6\dsa mini project\frontend\node_modules\esbuild\lib\main.js:2166:26)
+    at bundleConfigFile (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:35808:23)
+    at bundleAndLoadConfigFile (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:35795:24)
+    at loadConfigFromFile (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:35764:179)
+    at resolveConfig (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:35413:28)
+    at _createServer (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:25362:73)
+    at createServer$2 (file:///C:/SEM%206/dsa%20mini%20project/frontend/node_modules/vite/dist/node/chunks/config.js:25359:9)[39m
